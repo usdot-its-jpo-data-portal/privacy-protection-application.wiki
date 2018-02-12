@@ -1,3 +1,3 @@
 Two useful documents:
-* [The PPA Manual](privacy-protection-application/docs/cvdi-user-manual.md)
-* [PPA README.md](privacy-protection-application/README.md)
+* [The PPA Manual](https://github.com/usdot-its-jpo-data-portal/privacy-protection-application/docs/cvdi-user-manual.md)
+* [PPA README.md](https://github.com/usdot-its-jpo-data-portal/privacy-protection-application/README.md)
