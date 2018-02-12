@@ -1,1 +1,1 @@
-Welcome to the privacy-protection-application wiki!
+See the [Documentation].
